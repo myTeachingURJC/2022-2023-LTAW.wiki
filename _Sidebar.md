@@ -4,7 +4,7 @@
 
 * [S0: Presentación]()
 * S1: Lenguajes de marcado. Markdown 
-* S2: Node.js]
+* S2: Node.js
 * S3: Node.js. Módulos  
 * S4: XML  
 * S5: JSON   

@@ -3,7 +3,7 @@
 # Sesión 0: Presentación
 
 * **Tiempo**: 20 Minutos 
-* **Fecha**: Martes, 24 de Enero de 2022
+* **Fecha**: Martes, 24 de Enero de 2023
 * **Objetivos de la sesión**:
   * Presentación de la asignatura
 

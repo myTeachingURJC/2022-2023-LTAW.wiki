@@ -16,8 +16,9 @@
 
 # Estudiantes
 
+* [Alcácer López, Jorge](https://github.com/jalcacer) 
+* [Montero González, Diego](https://github.com/dmonterog2018) 
 * Acedo Panizo, Gonzalo  
-* [Alcácer López, Jorge](https://github.com/jalcacer)    
 * AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  
 * CHOZAS GONZALEZ, RAQUEL  
@@ -31,7 +32,6 @@
 * IZQUIERDO RIOLOBOS, LUCÍA  
 * JIMÉNEZ LOZANO, ADRIÁN  
 * LAIN HERRANZ, GUILLERMO  
-* MONTERO GONZÁLEZ, DIEGO  
 * NICA , IONUT CLAUDIU  
 * PATÓN RODRÍGUEZ, DANIEL  
 * ROMERO MENDOZA, GERARDO  

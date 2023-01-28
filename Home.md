@@ -18,7 +18,7 @@
 
 * [Alcácer López, Jorge](https://github.com/jalcacer) 
 * [Montero González, Diego](https://github.com/dmonterog2018)  
-* [GARRIDO JUEZ, MARTA](https://github.com/marta6099)   
+* [Garrido Juez, Marta](https://github.com/marta6099)   
 * Acedo Panizo, Gonzalo  
 * AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  

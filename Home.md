@@ -20,10 +20,10 @@
 * [Montero González, Diego](https://github.com/dmonterog2018)  
 * [Garrido Juez, Marta](https://github.com/marta6099)   
 * [Gutierrez Garcia, Alvaro](https://github.com/agutig)   
+* [Amengual Mudarra, Noelia](https://github.com/namengualm)  
 
 ## Pendiente
 * Acedo Panizo, Gonzalo  
-* AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  
 * CHOZAS GONZALEZ, RAQUEL  
 * CUICHAN FLORES, FLAVIO ANDRES  

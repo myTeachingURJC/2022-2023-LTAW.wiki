@@ -17,7 +17,8 @@
 # Estudiantes
 
 * [Alcácer López, Jorge](https://github.com/jalcacer) 
-* [Montero González, Diego](https://github.com/dmonterog2018) 
+* [Montero González, Diego](https://github.com/dmonterog2018)  
+* [GARRIDO JUEZ, MARTA](https://github.com/marta6099)   
 * Acedo Panizo, Gonzalo  
 * AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  
@@ -25,7 +26,6 @@
 * CUICHAN FLORES, FLAVIO ANDRES  
 * DOMÍNGUEZ ERREJÓN, ÁLVARO  
 * GARCÍA RODRÍGUEZ, PAULA  
-* GARRIDO JUEZ, MARTA  
 * GÓMEZ CANTADOR, RAÚL  
 * GONZÁLEZ VEIGA, NURIA  
 * GUTIERREZ GARCIA, ALVARO  

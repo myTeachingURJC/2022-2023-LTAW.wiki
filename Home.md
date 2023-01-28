@@ -23,7 +23,7 @@
 * [Amengual Mudarra, Noelia](https://github.com/namengualm)  
 * [Chozas González, Raquel](https://github.com/rchozas)  
 
-## Pendiente
+## Pendiente de recibir usuario github
 * Acedo Panizo, Gonzalo  
 * BERGANCIANO AGUILERA, DANIEL  
 * CUICHAN FLORES, FLAVIO ANDRES  

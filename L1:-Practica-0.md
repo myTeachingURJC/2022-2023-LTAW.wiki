@@ -47,7 +47,7 @@
 
 Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozilla.org/es-ES/firefox/), el [entorno de desarrollo VSCode](https://code.visualstudio.com/) y [Github](https://github.com)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/herramientas-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/herramientas-01.png)
 
 ## Preparando el entorno de Github
 
@@ -55,7 +55,7 @@ Las **herramientas** que usaremos serán el [navegador Firefox](https://www.mozi
 
 Esta es una imagen de mi página de usuario de github:
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/github-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/github-01.png)
 
 * **Prepara el respositorio de trabajo**. En este repositorio es donde irás haciendo las prácticas. Lo debes crear a partir de este repositorio **plantilla**: [LTAW-plantillas](https://github.com/myTeachingURJC/LTAW-plantillas). Entra en su web y pincha en el botón verde que dice **Use this template**
 
@@ -134,7 +134,7 @@ Es un IDE que está **muy extendido**, y lo usan **muchos desarrolladores**, por
 
 Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubuntu Software** (tienda de aplicaciones). Busca vscode e instálalo
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-02-ubuntu.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VScode-02-ubuntu.png)
 
 * **Arranca VScode**. Si pulsas en el **menú Help/About** podrás ver la versión instalada, y el sistema operativo
 
@@ -164,15 +164,15 @@ La **URL** de nuestro repo se queda **copiada**.
 
 Ahora nos vamos al **VSCode** y pinchamos en el botón de la barra lateral izquierda que dice **Source Control**
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VScode-07-github-clone-3.png)
 
 Y se nos desplegará una ventana lateral. Como queremos obtener el proyecto desde github, pinchamos en el botón AZUL que pone "Clone Repositoriy"
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VScode-08-github-clone-4.png)
 
 Se nos abre una entrada en la parte superior para que insertemos la URL de nuestro repositorio, la que habíamos copiado antes
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VScode-09-github-clone-5.png)
 
 La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V**. Para el caso de mi URL, lo que aparecerá será esto (pero a tí te aparecerá otra URL, con el nombre de tu usuario de github)
 
@@ -180,11 +180,11 @@ La pegamos pulsando el **botón derecho + Paste**, o bien con el atajo **Ctrl-V*
 
 Y pulsamos ENTER. Se nos abrirá otra ventana para indicar la carpeta donde queremos que se clone el repositorio. Utiliza la carpeta con el nombre que quieras, donde suelas dejar las prácticas de tus asignaturas. En este ejemplo yo he elegido la carpeta Prácticas que está en mi Home (En mi caso es una carpeta vacía, pero podría tener cosas dentro. NO hay problema)
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VScode-11-github-clone-6.png)
 
 Pulsa en la opción que dice "**Select Repository Location**"
 
-![](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VScode-12-github-clone-7.png)
 
 Se **baja el contenido del repositorio** y se guarda en la carpeta que le has indicado. En la parte inferior te indica si quieres **abrir este proyecto** para empezar a trabajar. No hace falta abrirlo, se podría hacer después, pero en nuestro caso sí queremos trabajar. Así que pinchamos en **OPEN**
 
@@ -400,7 +400,7 @@ Ahora podemos navegar entre las carpetas con normalidad. Nos metemos dentro de *
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-35.png)
 
-y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
+y copiamos ahí el fichero [logo-urjc.png](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/Logo-urjc.png) que hemos descargado previamente y que se encuentra en la carpeta de **descargas**:
 
 ![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L01/captura-36.gif)
 
@@ -504,8 +504,8 @@ Estos ejercicios hazlos dentro de la **carpeta P0** de tu repositorio **LTAW-PRA
 
 Sube estas dos imágenes al repositorio, cada una con su propio commit:
 
-* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img1.gif)
-* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/myTeachingURJC/2020-2021-LTAW/raw/main/L01/Ejercicio2-img2.jpg)
+* a)  Imagen: [Ejercicio2-img1.gif](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/Ejercicio2-img1.gif)
+* b)  Imagen: [Ejercicio2-img2.jpg](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/Ejercicio2-img2.jpg)
 
 ### Ejercicio 3
 

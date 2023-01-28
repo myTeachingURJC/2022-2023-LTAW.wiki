@@ -16,7 +16,7 @@
 
 # Estudiantes
 
-* ACEDO PANIZO, GONZALO  
+* Acedo Panizo, Gonzalo  
 * ALCÁCER LÓPEZ, JORGE  
 * AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  

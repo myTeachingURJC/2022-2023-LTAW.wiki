@@ -19,7 +19,9 @@
 * [Alcácer López, Jorge](https://github.com/jalcacer) 
 * [Montero González, Diego](https://github.com/dmonterog2018)  
 * [Garrido Juez, Marta](https://github.com/marta6099)   
-* [GUTIERREZ GARCIA, ALVARO](https://github.com/agutig)   
+* [Gutierrez Garcia, Alvaro](https://github.com/agutig)   
+
+## Pendiente
 * Acedo Panizo, Gonzalo  
 * AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  

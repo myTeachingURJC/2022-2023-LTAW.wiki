@@ -21,11 +21,11 @@
 * [Garrido Juez, Marta](https://github.com/marta6099)   
 * [Gutierrez Garcia, Alvaro](https://github.com/agutig)   
 * [Amengual Mudarra, Noelia](https://github.com/namengualm)  
+* [Chozas González, Raquel](https://github.com/rchozas)  
 
 ## Pendiente
 * Acedo Panizo, Gonzalo  
 * BERGANCIANO AGUILERA, DANIEL  
-* CHOZAS GONZALEZ, RAQUEL  
 * CUICHAN FLORES, FLAVIO ANDRES  
 * DOMÍNGUEZ ERREJÓN, ÁLVARO  
 * GARCÍA RODRÍGUEZ, PAULA  

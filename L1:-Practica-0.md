@@ -140,7 +140,7 @@ Si usas **Ubuntu**, lo puedes instalar muy fácilmente desde el menú de **Ubunt
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L01/VSCode-04.png)
 
-La versión que se nos ha instalado es la **1.63**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
+La versión que se nos ha instalado es la **1.74.3**. Utilizaremos **esa o una superior** (hay releases con mucha frecuencia)
 
 ## VSCode y Github
 

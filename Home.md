@@ -17,7 +17,7 @@
 # Estudiantes
 
 * Acedo Panizo, Gonzalo  
-* ALCÁCER LÓPEZ, JORGE  
+* [Alcácer López, Jorge](https://github.com/jalcacer)    
 * AMENGUAL MUDARRA, NOELIA  
 * BERGANCIANO AGUILERA, DANIEL  
 * CHOZAS GONZALEZ, RAQUEL  

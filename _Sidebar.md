@@ -1,4 +1,4 @@
-* [Página Inicial](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
+* [Página Inicial](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki)
 
 # TEORIA
 

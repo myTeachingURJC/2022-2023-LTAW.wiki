@@ -22,6 +22,9 @@
 * [Gutierrez Garcia, Alvaro](https://github.com/agutig)   
 * [Amengual Mudarra, Noelia](https://github.com/namengualm)  
 * [Chozas González, Raquel](https://github.com/rchozas)  
+* [Romero Mendoza, Gerardo](https://github.com/Gerardo-Romero)   
+* [Jimenez Lozano, Adrián](https://github.com/adrianjl25)  
+* [Gómez Cantador, Raúl](https://github.com/raulgc10)   
 
 ## Pendiente de recibir usuario github
 * Acedo Panizo, Gonzalo  
@@ -29,14 +32,11 @@
 * CUICHAN FLORES, FLAVIO ANDRES  
 * DOMÍNGUEZ ERREJÓN, ÁLVARO  
 * GARCÍA RODRÍGUEZ, PAULA  
-* GÓMEZ CANTADOR, RAÚL  
 * GONZÁLEZ VEIGA, NURIA  
 * IZQUIERDO RIOLOBOS, LUCÍA  
-* JIMÉNEZ LOZANO, ADRIÁN  
 * LAIN HERRANZ, GUILLERMO  
 * NICA , IONUT CLAUDIU  
 * PATÓN RODRÍGUEZ, DANIEL  
-* ROMERO MENDOZA, GERARDO  
 * ROSADO RAYA, EMILIO  
 
 

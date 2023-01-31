@@ -16,7 +16,7 @@
 * S11: A-frame 
 
 ### Soluciones
-* Ejercicios S1
+* [Ejercicios S1](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S1:-Soluciones-a-los-ejercicios)  
 
 # LABORATORIO
 

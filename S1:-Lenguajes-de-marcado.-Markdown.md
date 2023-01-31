@@ -159,7 +159,7 @@ Usando estas etiquetas, nuestro **documento ejemplo** lo escribiríamos así:
 
 ## SGML: Lenguaje de marcado generalizado
 
-En el apartado anteior **hemos definido nuestro propio lenguaje de marcado**, usando etiquetas con la sintáxis `<nombre> </nombre>`. Hemos definido **nuestras propias etiquetas**: `<documento>`, `<apartado>`, `<subapartado>`, ...
+En el apartado anterior **hemos definido nuestro propio lenguaje de marcado**, usando etiquetas con la sintáxis `<nombre> </nombre>`. Hemos definido **nuestras propias etiquetas**: `<documento>`, `<apartado>`, `<subapartado>`, ...
 
 Esto es precisamente lo que permite el **lenguaje SGML**: Nos permite crear **nuestro propio lenguaje de marcado** adaptado a nuestras necesidades. Especifica la **sintáxis** de las etiquetas y nos permite difinir sus nombres y su estructura como **nosotros queramos**. El fichero donde **definimos** qué etiquetas son válidas y su sintáxis, se denomina **definición del tipo de documento** y su extensión es **.dtd** (DTD = Document Type Definition)
 

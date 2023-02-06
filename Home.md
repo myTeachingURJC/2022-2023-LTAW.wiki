@@ -27,6 +27,7 @@
 * [Gómez Cantador, Raúl](https://github.com/raulgc10)   
 * [Cuichan Flores, Flavio Andrés](https://github.com/AndresCuichanFlores)  
 * [Acedo Panizo, Gonzalo](https://github.com/gonzaap)  
+* [Nica , Ionut Claudiu](https://github.com/claudio07madrid)  
 
 
 ## Pendiente de recibir usuario github
@@ -35,7 +36,6 @@
 * DOMÍNGUEZ ERREJÓN, ÁLVARO  
 * GONZÁLEZ VEIGA, NURIA  
 * LAIN HERRANZ, GUILLERMO  
-* NICA , IONUT CLAUDIU  
 * PATÓN RODRÍGUEZ, DANIEL  
 * ROSADO RAYA, EMILIO  
 * IZQUIERDO RIOLOBOS, LUCÍA  

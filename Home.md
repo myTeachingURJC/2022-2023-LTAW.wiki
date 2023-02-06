@@ -25,11 +25,13 @@
 * [Romero Mendoza, Gerardo](https://github.com/Gerardo-Romero)   
 * [Jimenez Lozano, Adrián](https://github.com/adrianjl25)  
 * [Gómez Cantador, Raúl](https://github.com/raulgc10)   
+* [Cuichan Flores, Flavio Andrés](https://github.com/AndresCuichanFlores)  
+* [Acedo Panizo, Gonzalo](https://github.com/gonzaap)  
+
 
 ## Pendiente de recibir usuario github
-* Acedo Panizo, Gonzalo  
+
 * BERGANCIANO AGUILERA, DANIEL  
-* CUICHAN FLORES, FLAVIO ANDRES  
 * DOMÍNGUEZ ERREJÓN, ÁLVARO  
 * GONZÁLEZ VEIGA, NURIA  
 * LAIN HERRANZ, GUILLERMO  

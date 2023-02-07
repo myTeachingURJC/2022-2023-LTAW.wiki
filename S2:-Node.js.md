@@ -552,7 +552,7 @@ Este es el resultado al **ejecutarlo**:
 Node.js viene con una serie de **módulos del sistema** listos para usarse. No hay que instalar nada adicional. Sólo hay que utilizar la palabra reservada `require` para importarlos. La sintaxis es esta:
 
 ```node
-//-- Importar el módulo 'moudule_name'
+//-- Importar el módulo 'module_name'
 const mod = require('module_name')
 ```
 

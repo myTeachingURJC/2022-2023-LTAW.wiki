@@ -3,7 +3,7 @@
 # Sesión 3: Node.js. Módulos
 
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 13-Febrero-2023 
+* **Fecha**: Martes, 14-Febrero-2023 
 * **Objetivos de la sesión**:
   * Aprender a analizar URLs con el módulo URL de nodejs
   * Analizar mensajes de solicitud y generar respuestas con el módulo http

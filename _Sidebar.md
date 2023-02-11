@@ -29,7 +29,7 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 1: Node.js: Tienda Básica
 * L3: Puesta en marcha
-* L4: Módulos]
+* L4: Módulos
 
 ### Práctica 2: Interacción cliente-servidor. Tienda mejorada
 * L5: Datos de la tienda y JSON  

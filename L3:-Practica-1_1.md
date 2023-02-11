@@ -109,11 +109,11 @@ Cuando llegues al servidor 5, pruébalo también desde el teléfono móvil
 
 ### Ejercicio 4: Analiza los mensajes de solicitud y respuesta http
 
-Usa el servidor 5 para analizar los mensajes de solicitud y respuesta con la herramienta Network del navegador
+Usa el servidor 5 para analizar los mensajes de solicitud y respuesta con la **herramienta Network** del navegador
 
 ## Resumen de tareas a realizar
 
-- [ ] Instala node 16.14.0
+- [ ] Instala node 18.14.0
 - [ ] Prueba los ejemplos de repaso de javascript
 - [ ] Prueba el ejemplo del temporizador
 - [ ] Prueba los ejemplos de servidores web, desde el 1 hasta el 5

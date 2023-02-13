@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L03/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L03/Portada/Portada.png)
 
 # Sesión Laboratorio 3: Práctica 1-1
 
@@ -34,7 +34,7 @@ En cualquier **aplicación web** hay dos partes: la del **servidor** (back-end) 
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L03/intro-01.png)
 
-Esta es una captura de la **tienda** realizada por [Noelia Arroyo](https://github.com/narroyoc96) en el curso 2021-2022
+Esta es una captura de la **tienda** realizada por [Noelia Arroyo](https://github.com/narroyoc96) en el curso 2022-2023
 
 ## Práctica 1 (ESPECIFICACIONES)
 
@@ -95,15 +95,15 @@ Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarroll
 
 ### Ejercicio 1: Javascript
 
-Prueba todos los programas en javascript descrito en la sesión de teoría: [Recordando javascript](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S2:-Node.js#recordando-javascript). Ejecútalos desde el terminal de VSCode, usando node. Estúdialos y asegúrate de que comprendes su funcionamiento
+Prueba todos los programas en javascript descrito en la sesión de teoría: [Recordando javascript](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S2:-Node.js#recordando-javascript). Ejecútalos desde el terminal de VSCode, usando node. Estúdialos y asegúrate de que comprendes su funcionamiento
 
 ### Ejercicio 2: Temporizadores
 
-Prueba el ejemplo de uso de los temporizadores de la sesión de teoría: [Temporizadores](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S2:-Node.js#temporizadores). Asegúrate de que comprendes su funcionamiento
+Prueba el ejemplo de uso de los temporizadores de la sesión de teoría: [Temporizadores](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S2:-Node.js#temporizadores). Asegúrate de que comprendes su funcionamiento
 
 ### Ejercicio 3: Servidores web Hola mundo
 
-Prueba los ejemplos de servidores web descrito en la sesión de teoría: [Servidores web Hola mundo](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S2:-Node.js#servidores-web-hola-mundo). Empieza por el 1, y sigue consecutivamente hasta llegar al servidor 5. Analiza qué cambios se han hecho al pasar de un servidor a otro, para comprender bien todos los detalles
+Prueba los ejemplos de servidores web descrito en la sesión de teoría: [Servidores web Hola mundo](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S2:-Node.js#servidores-web-hola-mundo). Empieza por el 1, y sigue consecutivamente hasta llegar al servidor 5. Analiza qué cambios se han hecho al pasar de un servidor a otro, para comprender bien todos los detalles
 
 Cuando llegues al servidor 5, pruébalo también desde el teléfono móvil
 

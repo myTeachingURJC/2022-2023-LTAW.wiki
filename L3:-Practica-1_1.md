@@ -85,7 +85,7 @@ Una vez instalado comprueba que tienes la **versión correcta** y que se puede e
 node -v
 ```
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L03/intro-02.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L03/intro-02.png)
 
 Si te sale la versión es que todo está funcionando correctamente y ¡lo tienes listo para trabajar! 😀️
 

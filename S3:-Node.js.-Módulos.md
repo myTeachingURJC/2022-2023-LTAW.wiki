@@ -136,21 +136,22 @@ La búsqueda son todos los caracteres que hay a continuación del carácter `?`.
 
 * **Ejemplo 3**
 
-Este es un ejemplo de una URL de Amazon: [Cubo de Rubik en amazon](https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4)
+Este es un ejemplo de una URL de Amazon: [Cubo de Rubik en amazon](https://www.amazon.es/RUBIKS-IMPOSIBLE-Rompecabezas-Dificultad-6063974/dp/B09J927GQY/ref=sr_1_8?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=30WT18IBTIVM2&keywords=rubik&qid=1676364950&sprefix=rubik%2Caps%2C97&sr=8-8)
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S03/images/url-04.png)
 
 La URL completa es muy larga:  
 
 ```
-https://www.amazon.es/M%C3%A1gico-Velocidad-Originario-Est%C3%A1ndar-Durable/dp/B07F6Y99KJ/ref=sr_1_4?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=rubik&qid=1614534648&sr=8-4
+https://www.amazon.es/RUBIKS-IMPOSIBLE-Rompecabezas-Dificultad-6063974/dp/B09J927GQY/ref=sr_1_8?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=30WT18IBTIVM2&keywords=rubik&qid=1676364950&sprefix=rubik%2Caps%2C97&sr=8-8
 ```
-El recurso es **Mágico-Velocidad-Originario-Estándar-Durable/dp/B07F6Y99KJ/ref=sr_1_4**. Se le pasan **5 parámetros**:
+El recurso es **RUBIKS-IMPOSIBLE-Rompecabezas-Dificultad-6063974/dp/B09J927GQY/ref=sr_1_8**. Se le pasan **6 parámetros**:
 
 * **__mk_es_ES**
-* **dchild**
-* **keywords=rubik**
+* **crid**
+* **keywords**
 * **qid**
+* **sprefix**
 * **sr**
 
 ### Creando un objeto URL

@@ -544,8 +544,8 @@ Los **mensajes de respuesta** son **objetos** que pertenecen a la **clase** [htt
 
 * **res.statusCode**: Establecer el código de respuesta
 * **res.statusMessage**: Establecer el código de respuesta "en humano"
-* **res.setHeader(nombre,valor): Añadir la cabecera indicada
-* **res.write(dato): Escribir información en el cuerpo del mensaje
+* **res.setHeader(nombre,valor)**: Añadir la cabecera indicada
+* **res.write(dato)**: Escribir información en el cuerpo del mensaje
 * **res.end()**: Terminar y enviar el mensaje
 
 #### Ejemplo 4: Generando mensaje de respuesta

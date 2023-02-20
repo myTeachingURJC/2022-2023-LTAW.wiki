@@ -27,7 +27,7 @@ Para completar el servidor web pedido necesitas utilizar los **módulos http**, 
 
 ## Actividades NO guiadas
 
-Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para practicas y aprender node.js se sugiero que realices los siguientes ejercicios. Si los haces, sitúalos dentro de la **carpeta P1/S3**
+Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarrollando por tu cuenta. Para practicar y aprender node.js te sugiero que realices los siguientes ejercicios. Si los haces, sitúalos dentro de la **carpeta P1/S3** en tu repositorio de prácticas
 
 ### Ejercicio 1: URL
 

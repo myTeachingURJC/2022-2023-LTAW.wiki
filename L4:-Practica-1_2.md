@@ -3,7 +3,7 @@
 # Sesión Laboratorio 4: Práctica 1-2
 
 * **Tiempo**: 2h
-* **Fecha**: Lunes, 20 de Febrero de 2022
+* **Fecha**: Lunes, 20 de Febrero de 2023
 * **Objetivos de la sesión**: 
   * Practicar con los módulos url, http y fs
   * Seguir trabajando en tu servidor web  

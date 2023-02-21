@@ -479,7 +479,7 @@ En XML se utilizaron los **ficheros .dtd** para las gramáticas, de forma que se
 Algunas de las **ventajas** son:
 
 * Los esquemas son más potentes
-* Soporta tipos de datos: String, xxxxxxxxx
+* Soporta tipos de datos: String, decimal, integer... 
 * Se usa el propio lenguaje XML para definir la gramática
 
 Veremos algunos **ejemplos** para comprender los esquemas. Ahora tendremos siempre **dos documentos**: el **.xml** con nuestro documento y el **.xsd** con la definición de la gramática del lenguaje

@@ -249,7 +249,7 @@ Nos aparecen otras dos opciones. La buena es la segunda. Pinchamos en ella, y se
 
 ## Espacios de nombres
 
-Cuando se **mezclan documentos XMLs** podría ocurrir que haya **etiquetas que tengan el mismo nombre**, pero que se utilicen para cosas diferentes. En nuestro ejemplo de la tienda se usa la etiqueta `<producto>`, que tendrá unos campos determinados. En podría ser que en otro documento también se usase la etiqueta producto pero con otros campos. Si se juntasen en el mismo documento el analizador no podría distinguirlos. La etiqueta <producto> sería `ambigüa`
+Cuando se **mezclan documentos XMLs** podría ocurrir que haya **etiquetas que tengan el mismo nombre**, pero que se utilicen para cosas diferentes. En nuestro ejemplo de la tienda se usa la etiqueta `<producto>`, que tendrá unos campos determinados. Podría ser que en otro documento también se usase la etiqueta producto pero con otros campos. Si se juntasen en el mismo documento el analizador no podría distinguirlos. La etiqueta <producto> sería `ambigüa`
 
 Para **solucionar la ambiguedad** se usan los **espacios de nombres**. La solución consiste en **añadir un prefijo**, al que se le asigna un **nombre** (URI) que lo identifique unívocamente. Esto se hace con el **atributo xmlns**
 

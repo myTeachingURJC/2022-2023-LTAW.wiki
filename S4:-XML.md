@@ -543,7 +543,7 @@ Pulsamos **TAB** y aparece la plantilla. El prefijo **xs** está resaltado para 
 
 Lo dejamos como está, así que apretamos **TAB**. Debemos introducir el nombre del **elemento raiz** de nuestro lenguaje
 
-![]()https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S04/images/xml-08-xsd-3.png
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S04/images/xml-08-xsd-3.png)
 
 Introducimos `tienda`. Y movemos el cursor para introducir el atributo **type** para definir el elemento tienda de **tipo String**
 

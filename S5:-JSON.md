@@ -96,12 +96,12 @@ Y esto es lo que obtenemos:
   "hireable": null,
   "bio": "Hola!Soy Obijuan! I'm an assitant professor at the Engineering school of the  URJC University.  I really believe in the opensource spirit of sharing information",
   "twitter_username": "Obijuan_cube",
-  "public_repos": 132,
+  "public_repos": 148,
   "public_gists": 1,
-  "followers": 1190,
-  "following": 13,
+  "followers": 1370,
+  "following": 16,
   "created_at": "2011-12-26T10:55:43Z",
-  "updated_at": "2021-03-09T06:20:51Z"
+  "updated_at": "2023-02-17T09:28:45Z"
 }
 ```
 

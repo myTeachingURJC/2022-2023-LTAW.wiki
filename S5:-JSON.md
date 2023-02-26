@@ -107,6 +107,10 @@ Y esto es lo que obtenemos:
 
 El servidor nos ha devuelto los datos en **formato JSON**. Si examinamos las **cabeceras del mensaje de respuesta**, en el campo **Content-Type** vemos que el tipo es **application/json**
 
+```
+curl -i https://api.github.com/users/Obijuan
+```
+
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S05/Images/Intro-02.png)
 
 Esto mismo lo podemos hacer desde el **navegador**. El **firefox** tiene un modo que permite ver los **datos JSON** recibidos. Si escribimos la **URL de acceso a los datos** obtendremos lo siguiente:

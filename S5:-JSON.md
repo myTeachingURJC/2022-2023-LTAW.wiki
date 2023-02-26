@@ -129,7 +129,7 @@ Puedes encontrar más información sobre la API de Github en este enlace: <https
 
 ### Accediendo a información meteorológica
 
-Existen servidores que **recopilan datos** sobre el **tiempo** y ofrecen **servicios web** para que nuestras aplicaciones los puedan utilizar (Por ejemplo en los teléfonos móviles). Uno de estos servidores es <https://www.metaweather.com/>
+Existen servidores que **recopilan datos** sobre el **tiempo** y ofrecen **servicios web** para que nuestras aplicaciones los puedan utilizar (Por ejemplo en los teléfonos móviles). En la mayoría de ellos hay que utilizar una **API-KEY** (hay que registrarse, y consigues la API-KEY). Pero hay algunos muy sencillos que no la requieren. Uno de ellos es  [wttr.in](https://github.com/chubin/wttr.in) (Github). Por ejemplo, para ver el tiempo en madrid podemos acceder a esta URL: [https://wttr.in/madrid?0](https://wttr.in/madrid?0)
 
 Si nos conectamos, por defecto aparecerá una **página web** con el tiempo de tu zona, y la **previsión** para los **próximos 5 días**
 

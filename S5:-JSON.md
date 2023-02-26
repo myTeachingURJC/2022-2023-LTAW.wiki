@@ -133,7 +133,7 @@ Existen servidores que **recopilan datos** sobre el **tiempo** y ofrecen **servi
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S05/Images/Intro-06.png)
 
-Sin embargo, si nos conectamos a esta URL: <https://www.metaweather.com/api/location/766273/> obtenemos directamente los datos en JSON. El número 766273 se corresponde con el [identificador WOEID](https://es.wikipedia.org/wiki/WOEID) de **Madrid**
+Sin embargo, si nos conectamos a esta URL: <https://wttr.in/madrid?0&format=j1> obtenemos directamente los datos en JSON
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S05/Images/Intro-07.png)
 

@@ -64,7 +64,7 @@ Vamos a acceder a **nuestros datos en Github**. Por un lado podemos acceder a el
 La **URL** para **acceder** directamente a los **datos** es esta: <https://api.github.com/users/Obijuan>. Como ejemplo hacemos una petición con **curl**
 
 ```
-$ curl https://api.github.com/users/Obijuan
+curl https://api.github.com/users/Obijuan
 ```
 Y esto es lo que obtenemos:
 

@@ -137,9 +137,6 @@ Sin embargo, si nos conectamos a esta URL: <https://wttr.in/madrid?0&format=j1> 
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S05/Images/Intro-07.png)
 
-Si pinchamos en el botón superior de **Collapse All** se ven los campos principales
-
-![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S05/Images/Intro-08.png)
 
 ### Genoma humano
 

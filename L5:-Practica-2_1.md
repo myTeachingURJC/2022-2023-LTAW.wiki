@@ -43,7 +43,7 @@ Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de l
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L05/intro-01.png)
 
-Esta es la captura de la tienda realizada por [Elena María del Río](https://github.com/Elenadr/2020-2021-LTAW-Practicas) en el curso 2020-2021
+Esta es la captura de la tienda realizada por [Javier Gabari](https://github.com/jgabari) en el curso 2020-2021
 
 ## Práctica 2 (ESPECIFIACIONES)
 

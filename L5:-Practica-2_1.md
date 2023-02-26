@@ -1,4 +1,4 @@
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L05/Portada/Portada.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L05/Portada/Portada.png)
 
 # Sesión Laboratorio 5: Práctica 2-1
 
@@ -41,7 +41,7 @@ En la **práctica 2** vamos a añadir **mecanismos** que permitan una **interacc
 
 Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de la compra**, **búsqueda con autocompletado** y el **procesamiento de la compra**. Todo ello programado usando node.js
 
-![](https://github.com/myTeachingURJC/2021-2022-LTAW/raw/main/L05/intro-01.png)
+![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/L05/intro-01.png)
 
 Esta es la captura de la tienda realizada por [Elena María del Río](https://github.com/Elenadr/2020-2021-LTAW-Practicas) en el curso 2020-2021
 
@@ -106,7 +106,7 @@ Ya tienes las especificaiones de la práctica, por lo que la puedes ir desarroll
 
 ### Ejercicio 1: Formato JSON
 
-Haz los ejemplos del 1 al 5 que vimos en la sesión de teoría: [S5: JSON](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki/S5:-JSON). Prueba los ejemplos y estúdialos. Haz cambios para probar. Deja los ejemplos que hagas en la carpeta **P2/S5**
+Haz los ejemplos del 1 al 5 que vimos en la sesión de teoría: [S5: JSON](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S5:-JSON). Prueba los ejemplos y estúdialos. Haz cambios para probar. Deja los ejemplos que hagas en la carpeta **P2/S5**
 
 ### Ejercicio 2: Estructura del fichero tienda.json
 

@@ -45,7 +45,7 @@ Ampliaremos nuestra tienda para incluir **registro de usuarios**, **carrito de l
 
 Esta es la captura de la tienda realizada por [Javier Gabari](https://github.com/jgabari) en el curso 2020-2021
 
-## Práctica 2 (ESPECIFIACIONES)
+## Práctica 2 (ESPECIFICACIONES)
 
 Ampliar la **tienda on-line** de la práctica 1 para incluir las nuevas características que se indican en los siguientes apartados. Debes hacer una **documentación técnica** y un **manual de usuario**, ambos en markdown en la wiki de la práctica P2. Si haces mejoras, índicalas explícitamente en la documentación. El servidor debe atender las peticiones en el **puerto 9000**
 

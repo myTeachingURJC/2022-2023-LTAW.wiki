@@ -12,7 +12,7 @@
 ## Contenido 
 
 * [Introducción](#introducci%C3%B3n)
-* [Práctica 2 (ESPECIFICACIONES)](#pr%C3%A1ctica-2-especifiaciones)  
+* [Práctica 2 (ESPECIFICACIONES)](#pr%C3%A1ctica-2-especificaciones)  
   * [Base de datos en fichero JSON](#base-de-datos-en-fichero-json)  
   * [Front-end](#front-end)  
   * [Mejoras](#mejoras)  

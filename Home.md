@@ -28,7 +28,8 @@
 * [Cuichan Flores, Flavio Andrés](https://github.com/AndresCuichanFlores)  
 * [Acedo Panizo, Gonzalo](https://github.com/gonzaap)  
 * [Nica , Ionut Claudiu](https://github.com/claudio07madrid)  
-
+* [García Rodríguez, Paula](https://github.com/paaulaagarciiaa)  
+* [Izquierdo Riolobos, Lucía](https://github.com/luciaizq)  
 
 ## Pendiente de recibir usuario github
 
@@ -38,8 +39,7 @@
 * LAIN HERRANZ, GUILLERMO  
 * PATÓN RODRÍGUEZ, DANIEL  
 * ROSADO RAYA, EMILIO  
-* IZQUIERDO RIOLOBOS, LUCÍA  
-* GARCÍA RODRÍGUEZ, PAULA  
+
 
 
 # Cursos anteriores

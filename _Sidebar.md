@@ -8,11 +8,11 @@
 * [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)   
 * [S4: XML](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S4:-XML)  
 * [S5: JSON](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S5:-JSON)   
-* S6: Formularios y Cookies
-* S7: Peticiones AJAX
-* S8: NPM. Paquetes node.js
-* S9: Websockets
-* S10: Electron   
+* S6: Formularios y Cookies (13-Marzo-2023)  
+* S7: Peticiones AJAX (21-Marzo-2023)  
+* S8: NPM. Paquetes node.js (28-Marzo-2023)
+* S9: Websockets (11-Abril-2023)  
+* S10: Electron  (24-Abril-2023) 
 * S11: A-frame 
 
 ### Soluciones
@@ -33,20 +33,18 @@ Prácticas y sesiones de laboratorio
 
 ### Práctica 2: Interacción cliente-servidor. Tienda mejorada
 * [L5: Datos de la tienda y JSON](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/L5:-Practica-2_1)  
-* L6: Login, carrito, pedidos 
-* L7: Búsquedas
+* L6: Login, carrito, pedidos (14-Marzo-2023)  
+* L7: Búsquedas (27-Marzo-2023)
 * L8: ¡Oxígeno!. Tiempo de laboratorio para que avances con tu práctica 
 
 ### Práctica 3: Websockets: Chat
-* L9: Chat
-* L10: Chat
+* L9: Chat (17-Abril-2023)
+* L10: Chat (18-Abril-2023)
 
 ### Practica 4: Electron: Home Chat
 
-* L11: Home chat 
-* L12: Laboratorio puro. NO hay contenido nuevo 
-* L13: Laboratorio/Tutorias. No hay contenido nuevo 
-
+* L11: Home chat (25-Abril-2023)
+* L12: Laboratorio puro. NO hay contenido nuevo (8-Mayo-2023)
 
 # Cursos anteriores
 

@@ -8,7 +8,7 @@
 * [S3: Node.js. Módulos](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S3:-Node.js.-M%C3%B3dulos)   
 * [S4: XML](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S4:-XML)  
 * [S5: JSON](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S5:-JSON)   
-* S6: Formularios y Cookies (13-Marzo-2023)  
+* [S6: Formularios y Cookies](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S6:-Formularios-y-Cookies) (13-Marzo-2023)  
 * S7: Peticiones AJAX (21-Marzo-2023)  
 * S8: NPM. Paquetes node.js (28-Marzo-2023)
 * S9: Websockets (11-Abril-2023)  

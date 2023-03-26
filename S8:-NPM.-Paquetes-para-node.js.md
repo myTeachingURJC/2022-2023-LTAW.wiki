@@ -567,4 +567,4 @@ Y por supuesto, también nos funcionará desde el móvil si nos conectamos a la 
 # Enlaces
 
 * [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
-* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/universidad/facultades/escuela-de-ingenieria-de-fuenlabrada)
+* [Escuela de Ingeniería de Fuenlabrada (URJC)](https://www.urjc.es/eif)

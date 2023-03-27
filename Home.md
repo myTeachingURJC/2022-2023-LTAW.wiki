@@ -25,17 +25,17 @@
 * [Romero Mendoza, Gerardo](https://github.com/Gerardo-Romero)   
 * [Jimenez Lozano, Adrián](https://github.com/adrianjl25)  
 * [Gómez Cantador, Raúl](https://github.com/raulgc10)   
-* [Cuichan Flores, Flavio Andrés](https://github.com/AndresCuichanFlores)  
 * [Acedo Panizo, Gonzalo](https://github.com/gonzaap)  
 * [Nica , Ionut Claudiu](https://github.com/claudio07madrid)  
 * [García Rodríguez, Paula](https://github.com/paaulaagarciiaa)  
-* [Izquierdo Riolobos, Lucía](https://github.com/luciaizq)  
+* [Izquierdo Riolobos, Lucía](https://github.com/luciaizq) 
+* [González Veiga, Nuria](https://github.com/gonzaleznuria12) 
+* [Cuichan Flores, Flavio Andrés](https://github.com/AndresCuichanFlores)  (No presentado al parcial 1)
 
 ## Pendiente de recibir usuario github
 
 * BERGANCIANO AGUILERA, DANIEL  
 * DOMÍNGUEZ ERREJÓN, ÁLVARO  
-* GONZÁLEZ VEIGA, NURIA  
 * LAIN HERRANZ, GUILLERMO  
 * PATÓN RODRÍGUEZ, DANIEL  
 * ROSADO RAYA, EMILIO  

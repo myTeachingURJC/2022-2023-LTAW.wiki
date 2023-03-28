@@ -2,7 +2,7 @@
 
 # Sesión 9: Websockets
 * **Tiempo**: 2h (50 + 50min)
-* **Fecha**: Lunes, 11-Abril-2021 
+* **Fecha**: Lunes, 11-Abril-2023 
 * **Objetivos de la sesión**:
   * Entender los Websockets
   * Ejemplos de uso de websockets

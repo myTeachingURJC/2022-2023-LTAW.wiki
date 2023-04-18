@@ -12,7 +12,7 @@
 * [S7: Peticiones AJAX](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S7:-Peticiones-AJAX) (21-Marzo-2023)  
 * [S8: NPM. Paquetes node.js](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js) (28-Marzo-2023)  
 * [S9: Websockets](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S9:-Websockets) (11-Abril-2023)  
-* S10: Electron  (24-Abril-2023) 
+* [S10: Electron](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/S10:-Electron) (24-Abril-2023) 
 * S11: A-frame 
 
 ### Soluciones

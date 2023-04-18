@@ -260,7 +260,7 @@ Sin embargo, en los siguientes ejemplos dejaremos **activado el menú** porque u
 
 Las **ventanas** que abrimos en Electron en realidad son... **¡Navegadores!** Por lo que en ellos metemos **contenido web** (html, css, javascript). Estas páginas web pueden ser **externas** (descargadas de una URL de internet) o bien **internas**: nuestras propias páginas locales
 
-En este ejemplo cargamos la página de la Escuela: `https://www.urjc.es/etsit`, utilizando el método [win.loadURL()](https://www.electronjs.org/docs/api/browser-window#winloadurlurl-options)
+En este ejemplo cargamos la página de la Escuela: `https://www.urjc.es/eif`, utilizando el método [win.loadURL()](https://www.electronjs.org/docs/api/browser-window#winloadurlurl-options)
 
 * **Fichero**: main.js (versión 4)
 
@@ -292,9 +292,10 @@ electron.app.on('ready', () => {
 
   //-- Cargar contenido web en la ventana
   //-- La ventana es en realidad.... ¡un navegador!
-  win.loadURL('https://www.urjc.es/etsit');
+  win.loadURL('https://www.urjc.es/eif');
 
 });
+
 ```
 
 Al arrancar la app vemos la página de la escuela. El **título** de la ventana se ha sustituido por el proporcionado por la página web

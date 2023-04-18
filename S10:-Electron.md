@@ -559,7 +559,7 @@ Sin embargo, desde los procesos asociados a las interfaces gráficas (los proces
 * **Dar permisos de acceso** al proceso que se ejecuta en la ventana
 * **Establecer canales de comunicación** entre el **proceso main** (que tiene privilegios) y el **proceso de renderizado** (que no los tiene) para que intercambien información
 
-### Proceso de renderización con permisos
+### Proceso de renderización con permisos (Versión 9)
 
 Para poder acceder a la **API de node** (y por tanto al Sistema) desde la **página web de la interfaz**, tenemos que establecer los valores de las propiedades `nodeIntegration` y `contextIsolation` del objeto `webPreferences` de la ventana. Esto se hace desde el **proceso principal** al crear la ventana con `electron.BrowserWindow()' 
 

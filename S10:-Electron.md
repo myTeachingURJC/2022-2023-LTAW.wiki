@@ -373,7 +373,7 @@ Al lanzar la aplicación con `npm start` nos aparece una ventana con este conten
 
 El botón de **Test** no hace nada todavía, ya que no hemos añadido código javascript asociado a ese fichero HTML
 
-### Activando la política de seguridad de contenido (CSP)
+### Activando la política de seguridad de contenido (CSP) (Versión 6)
 
 En esta asignatura no nos estamos preocupando demasiado por la securidad. Nos estamos centrando en aprender los mecanismos básicos que hay en los servidores. PERO la **seguridad es un tema muy importante**. Y sobre todo si hacemos aplicaciones con Electron, ya que al usar tecnología web se podría sufrir un ataque que haga que se ejecute código javascript malicioso, y acceder totalmente a nuestra máquina (no sólo al navegador)
 
@@ -427,7 +427,7 @@ Ahora al **abrir la consola** ya **NO** vemos el aviso anterior
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S10/Images/electron-12.png)
 
-### Añadiendo imágenes y estilo a la interfaz
+### Añadiendo imágenes y estilo a la interfaz (Versión 7)
 
 La interfaz la definimos exactamente igual que cualquier página web. Como ejemplo vamos a añadir [esta imagen](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S10/Ejemplos/Version-7/logo-urjc.png) y un archivo de **estilo**
 

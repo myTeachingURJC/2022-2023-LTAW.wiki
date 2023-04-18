@@ -930,7 +930,7 @@ Al **ejecutarlo** vemos en **rojo** el mensaje que ha enviado el proceso main al
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S10/Images/electron-19.png)
 
-#### Paso de mensajes del proceso de renderizado al principal
+#### Paso de mensajes del proceso de renderizado al principal (Versión 11)
 
 El **proceso de renderizado** envía mensajes al proceso principal a través del método `electron.ipcRenderer.invoke()`. Y en el **proceso principal** se utiliza el método `electron.ipcMain.handle()` para estar a la **escucha** del evento y **ejecutar** la función de retrollamada asociada
 

@@ -21,7 +21,7 @@
   * [Creando la ventana principal (Versión 3)](#creando-la-ventana-principal-versi%C3%B3n-3)  
   * [Desactivando el menú por defecto](#desactivando-el-men%C3%BA-por-defecto)  
   * [Cargando contenido web en la ventana (Versión 4)](#cargando-contenido-web-en-la-ventana-versi%C3%B3n-4)  
-  * [Nuestra primera interfaz gráfica en HTML (Versión 5)](#nuestra-primera-interfaz-gr%C3%A1fica-en-html)  
+  * [Nuestra primera interfaz gráfica en HTML (Versión 5)](#nuestra-primera-interfaz-gr%C3%A1fica-en-html-versi%C3%B3n-5)  
   * [Activando la política de seguridad de contenido CSP (Versión 6)](#activando-la-pol%C3%ADtica-de-seguridad-de-contenido-csp-versi%C3%B3n-6)  
   * [Añadiendo imágenes y estilo a la interfaz (Versión 7)](#a%C3%B1adiendo-im%C3%A1genes-y-estilo-a-la-interfaz-versi%C3%B3n-7)  
   * [Proceso de renderizado asociado a la interfaz (Versión 8)](#proceso-de-renderizado-asociado-a-la-interfaz-versi%C3%B3n-8)  

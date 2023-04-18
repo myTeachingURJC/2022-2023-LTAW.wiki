@@ -157,7 +157,7 @@ Lo ejecutamos desde el terminal con el comando `npm start`:
 
 En la consola nos aparece el mensaje `Arrancando electron...` y el programa no termina. El **control lo tiene electron**, y para que termine hay que llamar a las funciones de su API. En esta primer versión lo interrumpimos pulsando `ctrl-c` desde la consola
 
-### Módulo App. Añadiendo el evento ready
+### Módulo App. Añadiendo el evento ready (Versión 2)
 
 En el módulo [electron.app](https://www.electronjs.org/docs/api/app) se encuentran todos los **eventos** para el control de la aplicación. Se usan desde el **proceso principal**. El evento `ready` nos indica que los módulos de electron se han cargado, y que está listo para ejecutar el proceso principal
 
@@ -182,7 +182,7 @@ Lo **ejecutamos**. Esto es lo que vemos en la **consola**:
 
 Efectivamente vemos la **traza de Ready**. ¡Nuestro código ya tiene el control! 😀️
 
-### Creando la ventana principal
+### Creando la ventana principal (Versión 3)
 
 La **ventana principal** de nuestra aplicación se crea llamando al método [electron.BrowserWindow()](https://www.electronjs.org/docs/api/browser-window#class-browserwindow), al que se le pasa como **parámetro** un **objeto** donde se definen las **propiedades de la ventana**. Nosotros le pasaremos los atributos **width** y **height** para establecer el **tamaño a 600x200**
 
@@ -256,7 +256,7 @@ Sin embargo, en los siguientes ejemplos dejaremos **activado el menú** porque u
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S10/Images/electron-08.png)
 
-### Cargando contenido web en la ventana
+### Cargando contenido web en la ventana (Versión 4)
 
 Las **ventanas** que abrimos en Electron en realidad son... **¡Navegadores!** Por lo que en ellos metemos **contenido web** (html, css, javascript). Estas páginas web pueden ser **externas** (descargadas de una URL de internet) o bien **internas**: nuestras propias páginas locales
 

@@ -745,7 +745,7 @@ La forma de realizarlo **varía** según que esta comunicación sea desde el pro
 
 Mediante este **mecanismo** se puede lograr que el **proceso de renderizado** NO tenga que acceder al Sistema, sino que le **pida la información sensible al proceso main**. Esto hará que **la aplicación** sea **más segura**. No obstante, por facilidad de los ejemplos, se seguirá dando permisos al proceso de renderizado
 
-#### Paso de mensajes del proceso principal al de renderizado
+#### Paso de mensajes del proceso principal al de renderizado (Versión 10)
 
 Como ejemplo modificaremos nuestra aplicación para que el **proceso principal** le envíe al de renderizado un **mensaje** asociado al evento `print` (el nombre del evento lo definimos nosotros. Podemos poner cualquiera). Al recibirlo, simplemente lo mostrará en la interfaz gráfica, en un párrafo nuevo creado para ello
 

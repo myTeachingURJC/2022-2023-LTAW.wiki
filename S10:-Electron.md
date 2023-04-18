@@ -302,7 +302,7 @@ Al arrancar la app vemos la página de la escuela. El **título** de la ventana 
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S10/Images/electron-09.png)
 
-### Nuestra primera interfaz gráfica en HTML
+### Nuestra primera interfaz gráfica en HTML (Versión 5)
 
 En vez de cargar una URL externa podemos abrir un **fichero html local**, con nuestra **interfaz gráfica** de la aplicación. Esto lo hacemos con el método [win.loadFile()](https://www.electronjs.org/docs/api/browser-window#winloadfilefilepath-options), que carga el fichero html que le pasemos como parámetro
 

@@ -43,7 +43,7 @@ Prácticas y sesiones de laboratorio
 
 ### Practica 4: Electron: Home Chat
 
-* L11: Home chat (25-Abril-2023)
+* [L11: Home chat](https://github.com/myTeachingURJC/2022-2023-LTAW/wiki/L11:-Practica-4_1) (25-Abril-2023)
 * L12: Laboratorio puro. NO hay contenido nuevo (8-Mayo-2023)
 
 # Cursos anteriores

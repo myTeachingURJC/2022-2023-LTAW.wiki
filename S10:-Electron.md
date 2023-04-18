@@ -1044,7 +1044,7 @@ En esta **animación** lo vemos en funcionamiento
 
 ![](https://github.com/myTeachingURJC/2022-2023-LTAW/raw/main/S10/Images/electron-21.gif)
 
-## Empaquetando la aplicación Electron (Versión 11)
+## Empaquetando la aplicación Electron (Versión 12)
 
 Una de las ventajas de Electron es que nos permite crear ficheros ejecutables para las diferentes plataformas (Linux, Mac, Windows) de manera sencilla. Para ello vamos a utilizar el paquete [electron-builder](https://www.electron.build/)
 
